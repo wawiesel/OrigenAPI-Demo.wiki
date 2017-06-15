@@ -1,4 +1,4 @@
-Check out this [test](https://wawiesel.github.io/OrigenAPI-Demo/d9/de5/tst_transition_matrix_updater_8cpp-example.html) for the TransitionMatrixUpdater at.
+Check out this [test](https://wawiesel.github.io/OrigenAPI-Demo/d9/de5/tst_transition_matrix_updater_8cpp-example.html) for the ``TransitionMatrixUpdater``.
 
 Specifically, the case``TEST( TransitionMatrixUpdater, StorageBounds47g )`` shows how to initialize the ``TransitionMatrixUpdater`` with a desired group structure. The input cross sections on the ``ReactionResource`` are then mapped to this group structure. This is called the **storage ** group structure. This does not need to be a very fine group structure. 
 
