@@ -1,6 +1,6 @@
 Check out this [test](https://wawiesel.github.io/OrigenAPI-Demo/d9/de5/tst_transition_matrix_updater_8cpp-example.html) for the ``TransitionMatrixUpdater``.
 
-Specifically, the case``TEST( TransitionMatrixUpdater, StorageBounds47g )`` shows how to initialize the ``TransitionMatrixUpdater`` with a desired group structure. The input cross sections on the ``ReactionResource`` are then mapped to this group structure. This is called the **storage ** group structure. This does not need to be a very fine group structure. 
+Specifically, the case``TEST( TransitionMatrixUpdater, StorageBounds47g )`` shows how to initialize the ``TransitionMatrixUpdater`` with a desired group structure. The input cross sections on the ``ReactionResource`` are then mapped to this group structure. This is called the **storage** group structure. This does not need to be a very fine group structure. 
 
 The other group structure is the **user** group structure. This can be the group structure of the transport code. See the ``TEST( TransitionMatrixUpdater, UserBounds47g )`` for a demonstration of setting the user bounds via ``set_user_bounds( group_bounds )``. Then later when you call ``update_mg_flux``, the flux must be provided in the user group structure. 
 
